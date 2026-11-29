@@ -1,0 +1,1 @@
+(function(){"use strict";var e=document.documentElement.lang==="en"?"en":"ar";document.addEventListener("click",function(t){var a=t.target&&t.target.closest?t.target.closest("a[data-app]"):null;if(a)try{var n=localStorage.getItem("hub-lang");e==="en"?localStorage.setItem("hub-lang","en"):n!=="eg"&&localStorage.setItem("hub-lang","ar")}catch{}})})();
