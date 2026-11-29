@@ -1,1 +1,1 @@
-window.HUB_ACCOUNTS=!1;
+window.HUB_ACCOUNTS=!0;
