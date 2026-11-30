@@ -1,1 +1,1 @@
-window.HubAssistantConfig={base:"https://api.osom.site"};
+window.HubAssistantConfig={base:""};
